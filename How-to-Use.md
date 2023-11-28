@@ -21,3 +21,7 @@ Please follow the below steps to use this app:
  5. This will result in a new barcode image that you can adjust in your Canva design.
 
 ![image](https://github.com/Dylan700/CanvaBarcodeGenerator/assets/54528768/24166b82-bead-47d2-b766-af241fc8037e)
+
+# Example Usage
+
+![barcode_generator](https://github.com/Dylan700/CanvaBarcodeGenerator/assets/54528768/f5a6d792-6c9a-4a1c-a083-4e211d004db7)
